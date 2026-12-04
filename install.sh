@@ -2,7 +2,7 @@ USERNAME="himethp16-bot"
 REPONAME="C30-sandbox-setup-script"
 USEREMAIL="himethp16@gmail.com"
 NAME="Himeth"
-REPOS=("git-intro" "holbertonschool-shell" "holbertonschool-low_level_programming""holberton-printf")
+REPOS=("git-intro" "holbertonschool-shell" "holbertonschool-low_level_programming")
 
 echo "hello geting bashrc";
 if [[ -f ~/.bashrc ]]; then
